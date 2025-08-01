@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MindfulAI - Web Programming Project</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+</head>
+<body>
+  <div class="presentation">
+    <!-- Slide 1: Title -->
+    <div class="slide active">
+      <h1>MindfulAI</h1>
+      <p class="highlight">Your Mental Health Companion</p>
+      <p>A Web Application for Emotional Support and Progress Tracking</p>
+      <div class="team">
+        <div>Zain Ali</div>
+        <div>Burhan</div>
+        <div>Saad Sibtain</div>
+      </div>
+      <p class="date">Web Programming | <script>document.write(new Date().toLocaleDateString())</script></p>
+    </div>
+
+    <!-- Slide 2: Overview -->
+    <div class="slide">
+      <h2>Project Overview</h2>
+      <ul>
+        <li>A mental health chatbot that listens, analyzes, and responds empathetically.</li>
+        <li>Real-time emotional analysis using <strong>Naive Bayes Classifier</strong>.</li>
+        <li>Progress tracking with mood trends and emotional statistics.</li>
+        <li>Tech Stack: React, Node.js, Express, MongoDB, JWT, Natural.js</li>
+      </ul>
+    </div>
+
+    <!-- Slide 3: Architecture -->
+    <div class="slide">
+      <h2>System Architecture</h2>
+      <p>Full-stack MERN with AI-powered classification</p>
+      <div class="img-container">
+        <img src="images/diagram.png" alt="System Architecture" />
+      </div>
+      <p><strong>Frontend:</strong> React | <strong>Backend:</strong> Express | <strong>AI:</strong> Naive Bayes | <strong>DB:</strong> MongoDB</p>
+    </div>
+
+    <!-- Slide 4: sendMessage Code -->
+    <div class="slide">
+      <h2>sendMessage Endpoint</h2>
+      <p>Processes user input, classifies emotion, generates bot response</p>
+      <div class="img-container">
+       <img src="images/chatcontrol.png" alt="sendMessage">
+      </div>
+    </div>
+
+    <!-- Slide 5: Login & Register -->
+    <div class="slide">
+      <h2>User Authentication</h2>
+      <p>Secure JWT-based login and registration</p>
+      <div class="img-container">
+        <img src="images/login.png" alt="login">
+        <img src="images/register.png" alt="register">
+      </div>
+    </div>
+
+    <!-- Slide 6: Naive Bayes Classifier -->
+    <div class="slide">
+      <h2>Emotional Analysis (Naive Bayes)</h2>
+      <p>Trains on mental health phrases to classify user emotion</p>
+      <div class="img-container">
+        <img src="images/naivebyes.png" alt="naivebyes">
+      </div>
+    </div>
+
+    <!-- Slide 7: Chat UI -->
+    <div class="slide">
+      <h2>User Interface - Chat Screen</h2>
+      <p>Interactive chat with daily mood check</p>
+      <div class="img-container">
+        <img src="images/Screenshot 2025-08-01 031858.png" alt="Chat Interface" />
+      </div>
+    </div>
+
+    <!-- Slide 8: Progress Tracker -->
+    <div class="slide">
+      <h2>Progress Tracker UI</h2>
+      <p>Visualize emotional trends and statistics</p>
+      <div class="img-container">
+        <img src="images/Screenshot 2025-08-01 032015.png" alt="Progress Tracker" />
+      </div>
+    </div>
+
+    <!-- Slide 9: Mood Trend -->
+    <div class="slide">
+      <h2>Mood Trend Visualization</h2>
+      <p>Weekly mood fluctuations and insights</p>
+      <div class="img-container">
+        <img src="images/Screenshot 2025-08-01 032035.png" alt="Mood Trend" />
+      </div>
+    </div>
+
+    <!-- Slide 10: Login Screen -->
+    <div class="slide">
+      <h2>Registration Form</h2>
+      <div class="img-container">
+        <img src="images/Screenshot From 2025-08-01 20-38-20.png" alt="Login Page" />
+      </div>
+    </div>
+
+    <!-- Slide 11: Register Screen -->
+    <div class="slide">
+      <h2>Login Form</h2>
+      <div class="img-container">
+        <img src="images/Screenshot From 2025-08-01 20-40-24.png" alt="Register Page" />
+      </div>
+    </div>
+
+    <!-- Slide 12: Challenges -->
+    <div class="slide">
+      <h2>Challenges & Solutions</h2>
+      <ul>
+        <li><strong>Challenge:</strong> Accurate emotion detection<br><strong>Solution:</strong> Fine-tuned Naive Bayes with domain-specific training data</li>
+        <li><strong>Challenge:</strong> Real-time chat updates<br><strong>Solution:</strong> Used WebSocket for live messaging</li>
+        <li><strong>Challenge:</strong> UI consistency<br><strong>Solution:</strong> Built with React components and CSS modules</li>
+      </ul>
+    </div>
+
+    <!-- Slide 13: Thank You -->
+    <div class="slide">
+      <h2>Thank You!</h2>
+      <p>We hope you enjoyed our presentation</p>
+      <p>Questions?</p>
+      <div class="team" style="margin-top: 30px;">
+        <div>Zain Ali</div>
+        <div>Burhan</div>
+        <div>Saad Sibtain</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav">
+    <button id="prev">Previous</button>
+    <button id="next">Next</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
